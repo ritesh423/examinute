@@ -161,11 +161,6 @@ export default function ExamsScreen() {
             ]}
           >
             <Text style={styles.privacyLinkText}>Privacy policy</Text>
-            <Ionicons
-              name="arrow-forward"
-              size={14}
-              color={theme.notebook.accent}
-            />
           </Pressable>
         }
       />
@@ -480,17 +475,16 @@ const styles = StyleSheet.create({
   content: { paddingLeft: 27, paddingRight: 17, paddingBottom: 40 },
   privacyLink: {
     alignSelf: "center",
-    flexDirection: "row",
     alignItems: "center",
-    gap: 6,
     minHeight: 44,
     paddingHorizontal: 14,
     marginTop: 8,
   },
   privacyLinkText: {
-    color: theme.notebook.accent,
-    fontFamily: theme.fontFamily.semiBold,
+    color: theme.notebook.muted,
+    fontFamily: theme.fontFamily.regular,
     fontSize: 12,
+    textDecorationLine: "underline",
   },
   header: { paddingTop: 12, paddingBottom: 23 },
   headerIntro: {
