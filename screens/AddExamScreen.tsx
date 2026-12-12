@@ -237,6 +237,7 @@ export default function AddExamScreen() {
                   value={reportingTime?.toLocaleTimeString(undefined, {
                     hour: "numeric",
                     minute: "2-digit",
+                    hour12: true,
                   })}
                 />
               </View>
@@ -250,6 +251,7 @@ export default function AddExamScreen() {
                   value={leaveByTime?.toLocaleTimeString(undefined, {
                     hour: "numeric",
                     minute: "2-digit",
+                    hour12: true,
                   })}
                 />
               </View>
@@ -416,6 +418,7 @@ export default function AddExamScreen() {
             }
             mode={activePicker === "examDate" ? "date" : "time"}
             display={Platform.OS === "ios" ? "spinner" : "default"}
+            is24Hour={false}
             onChange={handlePickerChange}
           />
         </View>
