@@ -15,11 +15,13 @@ A notebook-style exam planner that keeps the important details close when exam d
 ## Screenshots
 
 <p align="center">
-  <img src="assets/play-store/phone/01-exams.png" alt="Exams planner" width="190" />
-  <img src="assets/play-store/phone/02-create-exam.png" alt="Create exam" width="190" />
-  <img src="assets/play-store/phone/03-exam-day.png" alt="Exam Day" width="190" />
-  <img src="assets/play-store/phone/06-exam-plan.png" alt="Exam plan and admit card" width="190" />
+  <img src="assets/play-store/phone-editorial/01-all-exams.png" alt="Exams planner" width="190" />
+  <img src="assets/play-store/phone-editorial/02-exam-day.png" alt="Exam Day" width="190" />
+  <img src="assets/play-store/phone-editorial/03-admit-card.png" alt="Admit card" width="190" />
+  <img src="assets/play-store/phone-editorial/04-reminders.png" alt="Reminders" width="190" />
 </p>
+
+<sub>Device mockups: [iMockup](https://imockup.pro/)</sub>
 
 ## Run locally
 
